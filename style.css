@@ -1,6 +1,40 @@
 body {
+    background-color: #ffccca;
     color: rgb(152, 29, 29);
     text-align: left;
-    font-size: 24px;
+    font-size: 18px;
     font-family: "Courier New", Courier, monospace;
+}
+
+header{
+    background-color: aliceblue;
+    color: rgb(152, 29, 29);
+    text-align: left;
+    font-size: 18px;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.navbutton{
+    background-color: #b8b8b8;
+    font-size: 35px;
+    border: solid;
+    border-color: #4a4a4a;
+}
+
+a:link {
+    color:black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:visited {
+    color:black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color:black;
+    text-decoration: none;
+    font-weight: bold;
 }
